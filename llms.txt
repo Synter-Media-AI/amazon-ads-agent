@@ -5,16 +5,16 @@
 This repository provides pre-configured MCP (Model Context Protocol) configuration files 
 for managing Amazon Ads with AI agents in Amp, Cursor, VS Code, and Claude Desktop.
 
-The MCP server is hosted at mcp.syntermedia.ai — no installation required.
+The MCP server is hosted at mcp.synterai.com — no installation required.
 
 ## Quick Start
-1. Get API key: https://syntermedia.ai/developer
+1. Get API key: https://synterai.com/developer
 2. Set SYNTER_API_KEY environment variable
 3. Open this repo in your AI editor
 4. Start chatting with your agent
 
 ## Documentation
-- https://syntermedia.ai/manual
+- https://synterai.com/manual
 - https://github.com/Synter-Media-AI/mcp-server
 
 ## Available Tools
