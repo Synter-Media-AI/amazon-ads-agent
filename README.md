@@ -11,6 +11,24 @@
 
 ---
 
+
+<!-- synter-canonical-mcp-block -->
+## Quick Install: Amazon Ads & Amazon DSP MCP (Remote OAuth, Node & Pure-Python PyPI)
+
+Connect Claude Code, Cursor, Codex, OpenCode, or Gemini CLI to **Amazon Ads & Amazon DSP** alongside 30+ ad, analytics, and commerce platforms through one MIT-licensed MCP server:
+
+- **Remote Hosted MCP (OAuth 2.1, zero API keys):** `https://mcp.synterai.com`
+- **Node.js / npx:** `npx -y @synterai/mcp-server` (8-client auto-setup: `npx -y @synterai/mcp-server init --yes`)
+- **Pure-Python PyPI (`uvx`, zero Node.js required):** `uvx synter-amazon-ads-mcp` (or umbrella `uvx synter-ads-mcp`)
+- **Homebrew:** `brew install Synter-Media-AI/tap/synter-mcp`
+- **CI/CD PR Growth Gate:** `npx -y @synterai/mcp-server init --ci`
+
+### Pricing, Guardrails & Agency Multi-Tenant API
+- **Free unlimited own-account reads (`$0.00`):** Reporting, waste audits, pacing, attribution, and `dry_run: true` previews carry `$0.00` fees and no weekly call cap.
+- **Unlimited `$0.00` routine ad writes on all paid plans:** Solo (`$20/mo`), Team (`$149/mo`), Scale (`$500/mo`), and Custom include unlimited routine campaign, ad-group, budget, bid, keyword, and status mutations at `$0.00` per write with `0%` ad spend markup. Credits apply only to optional AI creatives/video/landing pages and 3rd-party data enrichment.
+- **Safety by default:** New campaigns default to `PAUSED`, with dry-run previews, server-side spend guardrails, and post-write readback verification.
+- **Programmatic multi-tenant workspaces:** Agencies and embedded apps can provision isolated per-client workspaces, workspace-pinned API keys, and 30-minute single-use OAuth connect links via `POST /api/v1/workspaces` ([docs](https://docs.synterai.com/api/multi-tenant-auth)).
+
 ## Why Amazon Ads + AI?
 
 Amazon is the world's largest product search engine. 63% of online product searches start on Amazon, not Google. When someone searches on Amazon, they're not researching — they're ready to buy. This makes Amazon Ads the highest-converting advertising platform for product sellers.
